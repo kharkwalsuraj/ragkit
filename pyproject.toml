@@ -1,0 +1,18 @@
+[project]
+name = "ragkit"
+version = "0.1.0"
+description = "A small server-side RAG toolkit built on cloud services"
+authors = [{ name = "Suraj Kharkwal", email = "kharkwalsuraj13@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=3.12.0",
+    "httpx>=0.29.0",
+    "mineru-open-sdk>=0.2.5",
+    "qdrant-client>=1.21.0",
+    "semantic-text-splitter>=0.33.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
