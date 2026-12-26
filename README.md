@@ -14,7 +14,7 @@ A small server-side RAG toolkit for Python. All the heavy work runs on cloud ser
 ## Install
 
 ```bash
-uv add "git+https://github.com/<user>/<repo>@v2"
+uv add "git+https://github.com/<user>/<repo>@v3"
 ```
 
 ## Keys
