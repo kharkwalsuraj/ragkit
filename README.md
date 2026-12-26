@@ -1,6 +1,6 @@
 # ragkit
 
-A small server-side RAG toolkit for Python. All the heavy work runs on cloud services.
+A simple RAG toolkit for learning purpose
 
 | Step   | Service                              |
 | ------ | ------------------------------------ |
@@ -14,7 +14,7 @@ A small server-side RAG toolkit for Python. All the heavy work runs on cloud ser
 ## Install
 
 ```bash
-uv add "git+https://github.com/<user>/<repo>@v3"
+uv add "https://github.com/kharkwalsuraj/ragkit.git"
 ```
 
 ## Keys
@@ -69,7 +69,6 @@ uv run --env-file .env python -m ragkit.llm.test_gemini
 ## Limits
 
 - Files up to 10 MB and 20 pages (MinerU's no-token mode).
-- No page numbers, so sources show the file and heading.
 - A table bigger than one chunk is split, and later parts have no header row.
 - A free Qdrant cluster is suspended after a week without use.
 - Documents are sent to third-party services, so avoid sensitive data.
